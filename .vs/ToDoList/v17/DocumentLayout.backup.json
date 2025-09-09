@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|c:\\users\\du\\hoclaptrinhcungnam\\todolist\\todolist\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|solutionrelative:todolist\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|c:\\users\\du\\hoclaptrinhcungnam\\todolist\\todolist\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|solutionrelative:todolist\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|c:\\users\\du\\hoclaptrinhcungnam\\todolist\\todolist\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|solutionrelative:todolist\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|c:\\users\\du\\hoclaptrinhcungnam\\todolist\\todolist\\models\\todolistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|solutionrelative:todolist\\models\\todolistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|c:\\users\\du\\hoclaptrinhcungnam\\todolist\\todolist\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|solutionrelative:todolist\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|c:\\users\\du\\hoclaptrinhcungnam\\todolist\\todolist\\views\\home\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|solutionrelative:todolist\\views\\home\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|c:\\users\\du\\hoclaptrinhcungnam\\todolist\\todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1ADE6AD-C5B7-4723-9E29-68E632ED643F}|TodoList\\TodoList.csproj|solutionrelative:todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TodoList\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TodoList\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAnwCkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T07:39:57.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Views\\Home\\Add.cshtml",
+              "RelativeDocumentMoniker": "TodoList\\Views\\Home\\Add.cshtml",
+              "ToolTip": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Views\\Home\\Add.cshtml",
+              "RelativeToolTip": "TodoList\\Views\\Home\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T08:01:49.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "TodoList\\Models\\Item.cs",
+              "ToolTip": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Models\\Item.cs",
+              "RelativeToolTip": "TodoList\\Models\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:02:34.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Models\\TodoListViewModel.cs",
+              "RelativeDocumentMoniker": "TodoList\\Models\\TodoListViewModel.cs",
+              "ToolTip": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Models\\TodoListViewModel.cs",
+              "RelativeToolTip": "TodoList\\Models\\TodoListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:40:50.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TodoList\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TodoList\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:01:08.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TodoList\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TodoList\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAcwDkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:59:27.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Program.cs",
+              "RelativeDocumentMoniker": "TodoList\\Program.cs",
+              "ToolTip": "C:\\Users\\Du\\HocLapTrinhCungNam\\ToDoList\\TodoList\\Program.cs",
+              "RelativeToolTip": "TodoList\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:34:56.566Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
